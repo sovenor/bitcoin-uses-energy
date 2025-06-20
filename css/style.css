@@ -1,0 +1,71 @@
+body{
+    margin: 0;
+    padding: 0;
+    background-color: #000000;
+}
+
+.outer-container{
+    margin: auto;
+    width: 100%;
+    max-width: 700px;
+}
+
+.inner-container{
+    width: 90%;
+    margin-left: 5%;
+    margin-right: 5%;
+}
+
+h1{
+  font-family: proxima-nova, sans-serif;
+  font-weight: 700;
+  font-style: normal;
+  text-align: left;
+  color: #ffffff;
+  font-size: 80px;
+  line-height: 1;
+}
+
+/* Media query for smaller screen sizes */
+@media screen and (max-width: 768px) {
+    h1 {
+        font-size: 55px;
+    }
+}
+
+/* Media query for larger screen sizes */
+@media screen and (min-width: 1200px) {
+    h1 {
+
+    }
+}
+
+/* Adjust font size for extremely large screens */
+@media screen and (min-width: 1600px) {
+    h1 {
+        font-size: 80px; /* Or any specific value you want for maximum font size */
+    }
+}
+
+p{
+    font-family: proxima-nova, sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    text-align: left;
+    color: #ffffff;
+    font-size: 32px;
+    line-height: 40px;
+}
+
+span.bold{
+    font-weight: 700 !important;
+}
+
+span.footer{
+    font-size: 21px;
+}
+
+a{
+    color: #ffffff;
+    text-decoration: underline;
+}
