@@ -24,7 +24,7 @@ This project presents a clear, accessible explanation of why Bitcoin uses energy
 ## Technology Stack
 
 - Pure HTML5 and CSS3
-- Proxima Nova typography via Adobe Typekit
+- Figtree typography, self-hosted (SIL Open Font License)
 - Responsive design with mobile-first approach
 - Microanalytics for privacy-focused tracking
 
@@ -84,7 +84,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 ## Credits
 
 - Created with ❤️ by [bitcoin.rocks](https://bitcoin.rocks)
-- Typography: Proxima Nova via Adobe Typekit
+- Typography: [Figtree](https://github.com/erikdkennedy/figtree) (SIL Open Font License)
 - Analytics: [Microanalytics](https://microanalytics.io)
 
 ## Links
